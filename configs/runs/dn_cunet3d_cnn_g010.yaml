@@ -1,0 +1,11 @@
+# 3D CU-Net trained at gaussian sigma=0.1 (noise sweep)
+_base_: ../base_denoise.yaml
+name: dn_cunet3d_cnn_g010
+list: G
+note: 3D CU-Net trained at gaussian sigma=0.1 (noise sweep)
+model:
+  arch: cunet3d
+  init: cnn
+data:
+  noise_type: gaussian
+  noise_level: 0.1

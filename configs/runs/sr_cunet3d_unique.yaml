@@ -1,0 +1,9 @@
+# unique branch only (= FLAIR only)
+_base_: ../base_sr.yaml
+name: sr_cunet3d_unique
+list: B
+note: unique branch only (= FLAIR only)
+model:
+  arch: cunet3d
+  init: linear
+  branches: unique_only

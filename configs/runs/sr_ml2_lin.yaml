@@ -1,0 +1,10 @@
+# SR depth L=2 (SR depth study L = 1, 2, 3)
+_base_: ../base_sr.yaml
+name: sr_ml2_lin
+list: B
+note: 'SR depth L=2 (SR depth study L = 1, 2, 3)'
+model:
+  arch: mlcunet3d
+  depth: 2
+  init: linear
+  shallow: softplus

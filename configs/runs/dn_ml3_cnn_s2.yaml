@@ -1,0 +1,16 @@
+# seed 2
+_base_: ../base_denoise.yaml
+name: dn_ml3_cnn_s2
+list: C
+note: seed 2
+model:
+  arch: mlcunet3d
+  depth: 3
+  init: cnn
+  shallow: softplus
+train:
+  amp: false
+  batch_size: 3
+  accum_steps: 2
+  clip_grad: 1.0
+  seed: 2

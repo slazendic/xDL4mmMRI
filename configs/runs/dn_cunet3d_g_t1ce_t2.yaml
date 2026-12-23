@@ -1,0 +1,12 @@
+# guidance subset: t1ce+t2
+_base_: ../base_denoise.yaml
+name: dn_cunet3d_g_t1ce_t2
+list: B
+note: 'guidance subset: t1ce+t2'
+model:
+  arch: cunet3d
+  init: cnn
+data:
+  guidance:
+  - t1ce
+  - t2

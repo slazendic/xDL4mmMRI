@@ -1,0 +1,17 @@
+dn_dncnn3d_gauss
+dn_drunet3d_gauss
+dn_unet1_gauss
+dn_cunet3d_cnn_gauss
+dn_ml3_cnn_gauss
+dn_cunet3d_cnn_r010
+dn_cunet3d_cnn_r050
+dn_cunet3d_cnn_r075
+dn_cunet3d_cnn_g010
+dn_cunet3d_cnn_g050
+dn_cunet3d_cnn_g075
+dn_cunet3d_cnn_noisyguid
+dn_ml3_cnn_noisyguid
+dn_unet4_gauss
+dn_cunet3d_cnn_res_gauss
+dn_ml3_cnn_res_gauss
+dn_unet4_noisyguid

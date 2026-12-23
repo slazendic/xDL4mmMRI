@@ -1,0 +1,9 @@
+# cubic spline interpolation
+_base_: ../base_sr.yaml
+name: sr_cubic
+list: baseline
+note: cubic spline interpolation
+model:
+  arch: identity
+data:
+  sr_upsampler: cubic

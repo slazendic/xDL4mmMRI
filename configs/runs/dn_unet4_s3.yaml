@@ -1,0 +1,11 @@
+# seed 3
+_base_: ../base_denoise.yaml
+name: dn_unet4_s3
+list: C
+note: seed 3
+model:
+  arch: unet3d
+  use_guidance: true
+  residual: true
+train:
+  seed: 3

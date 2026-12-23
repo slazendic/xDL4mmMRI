@@ -1,0 +1,13 @@
+dn_cunet3d_cnn_ext
+dn_drunet3d_ext
+dn_unet4_ext
+sr_cunet3d_lin_ext
+sr_cunet3d_lin_res_ext
+sr_ml3_lin_ext
+dn_ml3_cnn_ext
+sr_ml1_lin_ext
+dn_unet1_gauss_ext
+dn_drunet3d_gauss_ext
+dn_cunet3d_cnn_gauss_ext
+dn_ml3_lin_ext
+dn_ml2_lin_ext

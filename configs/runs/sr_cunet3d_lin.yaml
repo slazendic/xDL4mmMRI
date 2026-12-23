@@ -1,0 +1,8 @@
+# 3D CU-Net, linear (paper)
+_base_: ../base_sr.yaml
+name: sr_cunet3d_lin
+list: P
+note: 3D CU-Net, linear (paper)
+model:
+  arch: cunet3d
+  init: linear

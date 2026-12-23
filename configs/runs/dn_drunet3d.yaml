@@ -1,0 +1,9 @@
+# DRUNet-3D, FLAIR only, oracle sigma
+_base_: ../base_denoise.yaml
+name: dn_drunet3d
+list: P
+note: DRUNet-3D, FLAIR only, oracle sigma
+model:
+  arch: drunet3d
+data:
+  guidance: []

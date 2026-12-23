@@ -1,0 +1,9 @@
+# unique branch only (= FLAIR only)
+_base_: ../base_denoise.yaml
+name: dn_cunet3d_unique
+list: B
+note: unique branch only (= FLAIR only)
+model:
+  arch: cunet3d
+  init: cnn
+  branches: unique_only

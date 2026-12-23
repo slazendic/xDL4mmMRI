@@ -1,0 +1,4 @@
+# Super-resolution: degraded FLAIR = trilinear x2 down/up of the clean FLAIR (data.sr_factor), guidance T1, T1ce, T2.
+_base_: base.yaml
+data:
+  task: sr

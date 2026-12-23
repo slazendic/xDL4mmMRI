@@ -1,0 +1,7 @@
+Data freeze record, 2026-12-14 22:05
+dataset: BraTS 2021, subjects: 1209, excluded: 42
+split: train 847, val 181, test 181
+sha256 manifest.json        8386822922781c07d1c58777b67ee369fdc964955743e3bec185a2cdfc2f67cc
+sha256 checksums.sha256     c233d99ef0296978a04ffc287b55ed864ed5e7ec92e4d149103fd8201bcc5f05
+sha256 verify_report.json   037691ca1cddc3da6b64dfb699a82cf4b423fa8d6ac293f38af2d65addf3ecaf
+re-prepared and identical: 3 random subjects per split

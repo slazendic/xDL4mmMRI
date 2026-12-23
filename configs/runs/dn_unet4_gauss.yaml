@@ -1,0 +1,11 @@
+# UNet-3D, FLAIR + guidance, trained on Gaussian noise
+_base_: ../base_denoise.yaml
+name: dn_unet4_gauss
+list: G
+note: UNet-3D, FLAIR + guidance, trained on Gaussian noise
+model:
+  arch: unet3d
+  use_guidance: true
+  residual: true
+data:
+  noise_type: gaussian

@@ -1,0 +1,9 @@
+# nearest-neighbour interpolation
+_base_: ../base_sr.yaml
+name: sr_nearest
+list: baseline
+note: nearest-neighbour interpolation
+model:
+  arch: identity
+data:
+  sr_upsampler: nearest

@@ -1,0 +1,19 @@
+# Shared settings for every model of the article (denoising and super-resolution).
+data:
+  root: data/prepared         # output of: python -m xdl.data.prepare (BraTS 2021, see README)
+  target: flair
+  guidance: [t1, t1ce, t2]
+  noise_type: rician          # denoising only: rician | gaussian (training noise; evaluation uses both)
+  noise_level: 0.25           # sigma = level * std(clean FLAIR inside the brain mask)
+  noise_ref: fg_std
+  noise_seed: 12345           # fixes val/test noise; identical for all models
+  sr_factor: 2                # SR only: trilinear x2 down/up in all three axes
+train:
+  epochs: 60                  # 847 training subjects: about the optimizer steps of the original article
+  batch_size: 6
+  lr: 1.0e-4                  # as in the original article
+  step_size: 9                # StepLR: learning rate x gamma every 9 epochs
+  gamma: 0.9
+  seed: 1
+  amp: true                   # mixed precision, CUDA only (switched off per model where needed)
+  num_workers: 4

@@ -1,0 +1,10 @@
+# 3D CU-Net, CNN init, trained on Gaussian noise
+_base_: ../base_denoise.yaml
+name: dn_cunet3d_cnn_gauss
+list: G
+note: 3D CU-Net, CNN init, trained on Gaussian noise
+model:
+  arch: cunet3d
+  init: cnn
+data:
+  noise_type: gaussian

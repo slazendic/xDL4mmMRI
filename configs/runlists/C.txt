@@ -1,0 +1,10 @@
+dn_ml3_cnn_res_s2
+dn_unet4_s2
+dn_ml3_cnn_res_s3
+dn_unet4_s3
+dn_ml3_cnn_own
+dn_cunet3d_cnn_s2
+dn_ml3_cnn_s2
+dn_cunet3d_cnn_s3
+dn_ml3_cnn_s3
+sr_ml3_lin_own

@@ -1,0 +1,11 @@
+# 3D CU-Net + residual output and zero-initialised decoder (ablation, pre-specified 14 Dec 2026)
+_base_: ../base_denoise.yaml
+name: dn_cunet3d_cnn_res
+list: P
+note: 3D CU-Net + residual output and zero-initialised decoder (ablation, pre-specified
+  14 Dec 2026)
+model:
+  arch: cunet3d
+  init: cnn
+  residual_input: true
+  zero_init_output: true

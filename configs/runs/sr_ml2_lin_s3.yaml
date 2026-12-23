@@ -1,0 +1,12 @@
+# seed 3
+_base_: ../base_sr.yaml
+name: sr_ml2_lin_s3
+list: B
+note: seed 3
+model:
+  arch: mlcunet3d
+  depth: 2
+  init: linear
+  shallow: softplus
+train:
+  seed: 3

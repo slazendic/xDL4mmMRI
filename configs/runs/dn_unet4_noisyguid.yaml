@@ -1,0 +1,14 @@
+# UNet-3D, FLAIR + noisy guidance
+_base_: ../base_denoise.yaml
+name: dn_unet4_noisyguid
+list: G
+note: UNet-3D, FLAIR + noisy guidance
+model:
+  arch: unet3d
+  use_guidance: true
+  residual: true
+data:
+  guidance_noise:
+    t1: 0.1
+    t1ce: 0.12
+    t2: 0.15

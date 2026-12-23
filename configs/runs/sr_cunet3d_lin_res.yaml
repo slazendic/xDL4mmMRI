@@ -1,0 +1,11 @@
+# 3D CU-Net + residual output and zero-initialised decoder (ablation, pre-specified 14 Dec 2026)
+_base_: ../base_sr.yaml
+name: sr_cunet3d_lin_res
+list: P
+note: 3D CU-Net + residual output and zero-initialised decoder (ablation, pre-specified
+  14 Dec 2026)
+model:
+  arch: cunet3d
+  init: linear
+  residual_input: true
+  zero_init_output: true

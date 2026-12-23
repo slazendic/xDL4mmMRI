@@ -1,0 +1,7 @@
+# dn_cunet3d_cnn_gauss continued to 180 epochs (convergence rule, sensitivity analysis)
+_base_: dn_cunet3d_cnn_gauss.yaml
+name: dn_cunet3d_cnn_gauss_ext
+list: E
+note: dn_cunet3d_cnn_gauss continued from epoch 60 to 180 (convergence rule of 17 Dec 2026)
+train:
+  epochs: 180

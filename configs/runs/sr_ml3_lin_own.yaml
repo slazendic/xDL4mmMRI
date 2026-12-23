@@ -1,0 +1,11 @@
+# unique modules see only their own contrast (SR counterpart of dn_ml3_cnn_own)
+_base_: ../base_sr.yaml
+name: sr_ml3_lin_own
+list: C
+note: unique modules see only their own contrast (SR counterpart of dn_ml3_cnn_own)
+model:
+  arch: mlcunet3d
+  depth: 3
+  init: linear
+  shallow: softplus
+  unique_inputs: own

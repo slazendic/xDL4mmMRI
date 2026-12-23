@@ -1,0 +1,9 @@
+# SRResNet (2D, slice-wise, pre-upsampled), FLAIR only
+_base_: ../base_sr.yaml
+name: sr_srresnet
+list: P
+note: SRResNet (2D, slice-wise, pre-upsampled), FLAIR only
+model:
+  arch: srresnet2d
+data:
+  guidance: []

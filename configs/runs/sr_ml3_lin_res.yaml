@@ -1,0 +1,13 @@
+# ML3-CU-Net 3D + residual output and zero-initialised decoder (ablation, pre-specified 14 Dec 2026)
+_base_: ../base_sr.yaml
+name: sr_ml3_lin_res
+list: P
+note: ML3-CU-Net 3D + residual output and zero-initialised decoder (ablation, pre-specified
+  14 Dec 2026)
+model:
+  arch: mlcunet3d
+  depth: 3
+  init: linear
+  shallow: softplus
+  residual_input: true
+  zero_init_output: true

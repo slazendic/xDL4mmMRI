@@ -1,0 +1,10 @@
+# 3D CU-Net without guidance
+_base_: ../base_denoise.yaml
+name: dn_cunet3d_target
+list: B
+note: 3D CU-Net without guidance
+model:
+  arch: cunet3d
+  init: cnn
+data:
+  guidance: []

@@ -1,0 +1,10 @@
+# DRUNet-3D, trained on Gaussian noise
+_base_: ../base_denoise.yaml
+name: dn_drunet3d_gauss
+list: G
+note: DRUNet-3D, trained on Gaussian noise
+model:
+  arch: drunet3d
+data:
+  guidance: []
+  noise_type: gaussian

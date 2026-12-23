@@ -1,0 +1,34 @@
+# never commit MRI data, reconstructions, checkpoints or run outputs
+data/*/
+!data/xdl2021/
+data/xdl2021/*/
+*.npz
+*.npy
+*.nii
+*.nii.gz
+*.h5
+*.hdf5
+*.pth
+*.pt
+*.tar
+*.zip
+/runs/
+/runs_failed/
+/logs/
+*.log
+RELEASE_SCAN.txt
+FILES_OVERVIEW.txt
+
+# Python / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+
+# outputs of the audit, training, evaluation and post-processing (per-subject files)
+/reports/
+/results/
+/runs_smoke/
+/build/
+*.egg-info/

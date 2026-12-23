@@ -1,0 +1,10 @@
+# Wavelet3D, Gaussian
+_base_: ../base_denoise.yaml
+name: dn_wavelet3d_gauss
+list: baseline
+note: Wavelet3D, Gaussian
+model:
+  arch: wavelet3d
+data:
+  guidance: []
+  noise_type: gaussian

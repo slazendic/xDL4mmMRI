@@ -1,0 +1,13 @@
+# 3D CU-Net, noisy guidance (T1 0.10, T1ce 0.12, T2 0.15)
+_base_: ../base_denoise.yaml
+name: dn_cunet3d_cnn_noisyguid
+list: G
+note: 3D CU-Net, noisy guidance (T1 0.10, T1ce 0.12, T2 0.15)
+model:
+  arch: cunet3d
+  init: cnn
+data:
+  guidance_noise:
+    t1: 0.1
+    t1ce: 0.12
+    t2: 0.15

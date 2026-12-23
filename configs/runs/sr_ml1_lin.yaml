@@ -1,0 +1,10 @@
+# ML-CU-Net 3D, L=1 linear (paper)
+_base_: ../base_sr.yaml
+name: sr_ml1_lin
+list: P
+note: ML-CU-Net 3D, L=1 linear (paper)
+model:
+  arch: mlcunet3d
+  depth: 1
+  init: linear
+  shallow: raw

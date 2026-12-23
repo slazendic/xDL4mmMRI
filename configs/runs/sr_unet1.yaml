@@ -1,0 +1,11 @@
+# UNet-3D, FLAIR only
+_base_: ../base_sr.yaml
+name: sr_unet1
+list: P
+note: UNet-3D, FLAIR only
+model:
+  arch: unet3d
+  use_guidance: false
+  residual: true
+data:
+  guidance: []

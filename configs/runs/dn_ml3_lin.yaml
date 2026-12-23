@@ -1,0 +1,15 @@
+# MM-ML-3D CU-Net L=3, linear (paper depth table)
+_base_: ../base_denoise.yaml
+name: dn_ml3_lin
+list: P
+note: MM-ML-3D CU-Net L=3, linear (paper depth table)
+model:
+  arch: mlcunet3d
+  depth: 3
+  init: linear
+  shallow: softplus
+train:
+  amp: false
+  batch_size: 3
+  accum_steps: 2
+  clip_grad: 1.0

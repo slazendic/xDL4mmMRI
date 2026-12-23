@@ -1,0 +1,20 @@
+# ML3-CU-Net 3D, noisy guidance
+_base_: ../base_denoise.yaml
+name: dn_ml3_cnn_noisyguid
+list: G
+note: ML3-CU-Net 3D, noisy guidance
+model:
+  arch: mlcunet3d
+  depth: 3
+  init: cnn
+  shallow: softplus
+data:
+  guidance_noise:
+    t1: 0.1
+    t1ce: 0.12
+    t2: 0.15
+train:
+  amp: false
+  batch_size: 3
+  accum_steps: 2
+  clip_grad: 1.0

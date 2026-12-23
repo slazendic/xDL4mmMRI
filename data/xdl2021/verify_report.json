@@ -1,0 +1,27 @@
+{
+  "root": "data/xdl2021",
+  "dataset": "BraTS 2021",
+  "split_sizes": {
+    "train": 847,
+    "val": 181,
+    "test": 181
+  },
+  "subjects_checked": 1209,
+  "id_overlap": 0,
+  "exact_duplicate_arrays": 0,
+  "max_cross_subject_corr": {
+    "flair": 0.7977443337440491,
+    "t1": 0.7271005511283875,
+    "t1ce": 0.6727702617645264,
+    "t2": 0.7866741418838501
+  },
+  "partial_coverage_subjects": [],
+  "brain_coverage_min_mean_max": [
+    0.3797511961722488,
+    0.6201373800694684,
+    0.7866411483253588
+  ],
+  "failures": [],
+  "warnings": [],
+  "passed": true
+}

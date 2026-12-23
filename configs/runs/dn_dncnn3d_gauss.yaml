@@ -1,0 +1,10 @@
+# DnCNN-3D, trained on Gaussian noise
+_base_: ../base_denoise.yaml
+name: dn_dncnn3d_gauss
+list: G
+note: DnCNN-3D, trained on Gaussian noise
+model:
+  arch: dncnn3d
+data:
+  guidance: []
+  noise_type: gaussian

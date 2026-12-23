@@ -1,0 +1,10 @@
+# BM3D, Gaussian
+_base_: ../base_denoise.yaml
+name: dn_bm3d_gauss
+list: baseline
+note: BM3D, Gaussian
+model:
+  arch: bm3d
+data:
+  guidance: []
+  noise_type: gaussian

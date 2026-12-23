@@ -1,0 +1,10 @@
+# ML3-CU-Net 3D, L=3 linear (paper)
+_base_: ../base_sr.yaml
+name: sr_ml3_lin
+list: P
+note: ML3-CU-Net 3D, L=3 linear (paper)
+model:
+  arch: mlcunet3d
+  depth: 3
+  init: linear
+  shallow: softplus

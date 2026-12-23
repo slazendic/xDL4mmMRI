@@ -1,0 +1,11 @@
+# seed 3
+_base_: ../base_sr.yaml
+name: sr_unet4_s3
+list: B
+note: seed 3
+model:
+  arch: unet3d
+  use_guidance: true
+  residual: true
+train:
+  seed: 3

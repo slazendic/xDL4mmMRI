@@ -1,0 +1,9 @@
+# UNet-3D, FLAIR + T1, T1ce, T2 (guided baseline)
+_base_: ../base_denoise.yaml
+name: dn_unet4
+list: P
+note: 'UNet-3D, FLAIR + T1, T1ce, T2 (guided baseline)'
+model:
+  arch: unet3d
+  use_guidance: true
+  residual: true

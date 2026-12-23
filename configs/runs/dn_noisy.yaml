@@ -1,0 +1,7 @@
+# noisy input
+_base_: ../base_denoise.yaml
+name: dn_noisy
+list: baseline
+note: noisy input
+model:
+  arch: identity

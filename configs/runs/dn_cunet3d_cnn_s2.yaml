@@ -1,0 +1,10 @@
+# seed 2
+_base_: ../base_denoise.yaml
+name: dn_cunet3d_cnn_s2
+list: C
+note: seed 2
+model:
+  arch: cunet3d
+  init: cnn
+train:
+  seed: 2

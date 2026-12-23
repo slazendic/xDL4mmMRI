@@ -1,0 +1,8 @@
+# 3D CU-Net, CNN init (paper)
+_base_: ../base_denoise.yaml
+name: dn_cunet3d_cnn
+list: P
+note: 3D CU-Net, CNN init (paper)
+model:
+  arch: cunet3d
+  init: cnn

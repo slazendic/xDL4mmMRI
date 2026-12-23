@@ -1,0 +1,4 @@
+# Denoising: degraded FLAIR = FLAIR + noise (data.noise_*), guidance T1, T1ce, T2.
+_base_: base.yaml
+data:
+  task: denoise

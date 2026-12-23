@@ -1,0 +1,19 @@
+# ML3-CU-Net 3D + res, Gaussian noise
+_base_: ../base_denoise.yaml
+name: dn_ml3_cnn_res_gauss
+list: G
+note: ML3-CU-Net 3D + res, Gaussian noise
+model:
+  arch: mlcunet3d
+  depth: 3
+  init: cnn
+  shallow: softplus
+  residual_input: true
+  zero_init_output: true
+data:
+  noise_type: gaussian
+train:
+  amp: false
+  batch_size: 3
+  accum_steps: 2
+  clip_grad: 1.0

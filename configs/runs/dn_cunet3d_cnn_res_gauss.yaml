@@ -1,0 +1,12 @@
+# 3D CU-Net + res, Gaussian noise
+_base_: ../base_denoise.yaml
+name: dn_cunet3d_cnn_res_gauss
+list: G
+note: 3D CU-Net + res, Gaussian noise
+model:
+  arch: cunet3d
+  init: cnn
+  residual_input: true
+  zero_init_output: true
+data:
+  noise_type: gaussian

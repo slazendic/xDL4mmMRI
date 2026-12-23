@@ -1,0 +1,10 @@
+# SR 3D CU-Net without guidance
+_base_: ../base_sr.yaml
+name: sr_cunet3d_target
+list: B
+note: SR 3D CU-Net without guidance
+model:
+  arch: cunet3d
+  init: linear
+data:
+  guidance: []

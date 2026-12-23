@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xdl4mmmri"
+version = "1.0.0"
+description = "Multimodal hierarchical sparse coding for MRI restoration: unfolded networks and learned representations"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Aleksandar Kršić" },
+    { name = "Eduard Van De Meersch" },
+    { name = "Nebojša Ralević" },
+    { name = "Srđan Lazendić" },
+]
+dynamic = ["dependencies"]
+
+[tool.setuptools.packages.find]
+include = ["xdl*"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }

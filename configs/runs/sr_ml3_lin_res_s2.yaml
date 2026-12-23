@@ -1,0 +1,14 @@
+# seed 2
+_base_: ../base_sr.yaml
+name: sr_ml3_lin_res_s2
+list: B
+note: seed 2
+model:
+  arch: mlcunet3d
+  depth: 3
+  init: linear
+  shallow: softplus
+  residual_input: true
+  zero_init_output: true
+train:
+  seed: 2

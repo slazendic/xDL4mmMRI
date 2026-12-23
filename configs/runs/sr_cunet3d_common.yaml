@@ -1,0 +1,9 @@
+# common branch only
+_base_: ../base_sr.yaml
+name: sr_cunet3d_common
+list: B
+note: common branch only
+model:
+  arch: cunet3d
+  init: linear
+  branches: common_only

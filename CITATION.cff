@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "xDL4mmMRI: Multimodal Hierarchical Sparse Coding for MRI Restoration"
+type: software
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/slazendic/xDL4mmMRI"
+authors:
+  - family-names: Kršić
+    given-names: Aleksandar
+    orcid: "https://orcid.org/0009-0005-5428-0735"
+    affiliation: "Faculty of Technical Sciences, University of Novi Sad"
+  - family-names: Van De Meersch
+    given-names: Eduard
+    orcid: "https://orcid.org/0009-0003-3615-0385"
+    affiliation: "Department of Electronics and Information Systems, Ghent University"
+  - family-names: Ralević
+    given-names: Nebojša
+    orcid: "https://orcid.org/0000-0002-3825-9822"
+    affiliation: "Faculty of Technical Sciences, University of Novi Sad"
+  - family-names: Lazendić
+    given-names: Srđan
+    orcid: "https://orcid.org/0000-0003-2772-9240"
+    affiliation: "Department of Electronics and Information Systems, Ghent University"
+preferred-citation:
+  type: article
+  title: "Multimodal Hierarchical Sparse Coding for MRI Restoration: Unfolded Networks and Learned Representations"
+  journal: Mathematics
+  status: submitted
+  authors:
+    - family-names: Kršić
+      given-names: Aleksandar
+    - family-names: Van De Meersch
+      given-names: Eduard
+    - family-names: Ralević
+      given-names: Nebojša
+    - family-names: Lazendić
+      given-names: Srđan

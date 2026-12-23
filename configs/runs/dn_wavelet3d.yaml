@@ -1,0 +1,9 @@
+# Wavelet3D, threshold tuned on val
+_base_: ../base_denoise.yaml
+name: dn_wavelet3d
+list: baseline
+note: Wavelet3D, threshold tuned on val
+model:
+  arch: wavelet3d
+data:
+  guidance: []

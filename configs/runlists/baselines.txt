@@ -1,0 +1,8 @@
+dn_noisy
+dn_wavelet3d
+dn_bm3d
+sr_trilinear
+sr_nearest
+sr_cubic
+dn_wavelet3d_gauss
+dn_bm3d_gauss
